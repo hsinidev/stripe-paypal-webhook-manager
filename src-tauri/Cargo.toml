@@ -1,0 +1,18 @@
+[package]
+name = "app-20-stripe-paypal-webhook-manager"
+version = "0.1.0"
+description = "Fintech Neon Stripe and PayPal Webhook Manager and License Server"
+authors = ["HSINI MOHAMED <contact@hsini.dev>"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { workspace = true }
+
+[dependencies]
+tauri = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+rusqlite = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
